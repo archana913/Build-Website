@@ -1,0 +1,2 @@
+# Build-Website
+This project is a responsive website built using HTML and CSS media queries. The design adapts to different screen sizes—desktop, tablet, and mobile—ensuring a smooth user experience across devices.
